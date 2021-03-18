@@ -1,4 +1,4 @@
-##### Capacity of an Array
+#### Capacity of an Array
 The maximum number of items the array can hold. Capacity of an array can be accessed by using Length property of an array.
 ##### Length of an Array
 The number of items currently in the array. You need to keep track of the length of the array as there is no in-built property for tracking this.
