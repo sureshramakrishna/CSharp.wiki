@@ -1,4 +1,4 @@
-### Capacity of an Array
+##### Capacity of an Array
 The maximum number of items the array can hold. Capacity of an array can be accessed by using Length property of an array.
 Length of an Array – The number of items currently in the array. You need to keep track of the length of the array as there is no in-built property for tracking this.
 Cross-Platform –Cross-platform software can run on most or all systems with little or no modification. Enables programmers to develop software for different platforms (OS/Hardware) by writing a program only once. Dot Net Core project compiled in Linux can be run on windows and vice-versa.
