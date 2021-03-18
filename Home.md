@@ -1,1 +1,1 @@
-(Terminologies)
+[Terminologies](https://github.com/Suresh-Ramakrishna/CSharp/wiki/Terminologies)
